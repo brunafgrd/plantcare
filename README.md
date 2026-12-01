@@ -37,7 +37,16 @@ Minhas atividades envolveram:
 
 ## 📷 Interface do sistema
 
-Em breve, imagens da aplicação.
+### Tela inicial
+
+![Interface inicial](interface.png)
+
+### Demonstração de interação
+
+![Demonstração](demonstracao.png)
+
+A interface permite inserir uma descrição dos sintomas da planta em linguagem natural. A integração com o sistema especialista em Prolog está em desenvolvimento.
+
 
 ## 🚧 Status do projeto
 
